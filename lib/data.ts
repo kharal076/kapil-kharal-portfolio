@@ -1,0 +1,116 @@
+import { image } from "framer-motion/client";
+
+export const portfolioData = {
+  personal: {
+    name: "Kapil Kharal",
+    title: "Software Engineer & Analyst",
+    tagline: "Full-Stack Developer crafting scalable and user-focused digital experiences.",
+    avatar: "/images/kapil-kharal.png",
+    bio: "I'm a full-stack developer with a designer's eye. I specialize in building thoughtful web experiences — from pixel-perfect interfaces to robust backend systems. Currently open to freelance projects and full-time roles.",
+    location: "Kathmandu, Nepal",
+    email: "kapilkharal28@gmail.com",
+    phone: "+977-9863487737",
+    website: "kapilkharal.com",
+  },
+  social: [
+    { label: "GitHub", url: "https://github.com/kharal076", icon: "github" },
+    { label: "LinkedIn", url: "https://linkedin.com/in/kapil-kharal-K055", icon: "linkedin" },
+    { label: "Twitter", url: "https://twitter.com", icon: "twitter" },
+    { label: "Dribbble", url: "https://dribbble.com", icon: "dribbble" },
+  ],
+  skills: [
+    { category: "Frontend", items: ["React", "Next.js", "TypeScript", "Tailwind CSS"] },
+    { category: "Backend", items: ["Java (Spring Boot)", "Python (Django)", "Node.js", "MySQL", "PostgreSQL"] },
+    { category: "Design", items: ["Figma", "UI/UX Design", "Design Systems"] },
+    { category: "Tools", items: ["Git", "Gradle", "VS Code", "RESTful API Integration", "AWS (basic)"] },
+  ],
+  experience: [
+    {
+      role: "Frontend Developer (Freelancing)",
+      company: "LishuTech",
+      period: "Feb 2025 – Jan 2026",
+      description: [
+        "Developed and maintained responsive user interfaces using React, Next.js, and TypeScript.",
+        "Built reusable, scalable UI components using Tailwind CSS.",
+        "Optimized application performance using Next.js SSR/SSG, pagination, and state management.",
+        "Converted Figma UI/UX designs into usability and accessibility best practices.",
+        "Collaborated with designers and backend engineers to implement features and optimize performance.",
+        "Participated in code reviews, Sprint planning, and agile development processes.",
+      ],
+      tags: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
+    },
+    {
+      role: "Java Software Developer Intern",
+      company: "Nuptse Technology",
+      period: "April 2024 – July 2024",
+      description: [
+        "Worked with Asset Management System using Spring Boot and Next.js.",
+        "Developed backend services including API endpoints for Asset and Asset Location.",
+        "Built front-end UIs with Next.js including form validation and dynamic tables.",
+        "Conducted debugging and automated testing with Gradle.",
+      ],
+      tags: ["Java (Spring Boot)", "Next.js", "Django", "Gradle"],
+    },
+  ],
+  projects: [
+    {
+      title: "TMS (Tailor Management System)",
+      category: "Web App",
+      description: "Created comprehensive management system interface using Next.js, React, TypeScript, and Tailwind CSS",
+      tech: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+      link: "https://tailor-management-system-seven.vercel.app/",
+      color: "from-amber-500/20 to-orange-500/10",
+      image: "/images/tms.png",
+    },
+    {
+      title: "Fusion Expeditions Website",
+      category: "Web App",
+      description: "Developed travel industry website with modern tech stack (Next.js, React, TypeScript, Tailwind)",
+      tech: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+      link: "https://fusion-sable.vercel.app/",
+      color: "from-violet-500/20 to-purple-500/10",
+      image: "/images/fusion.png",
+    },
+    {
+      title: "LishuTech Official Website",
+      category: "Web App",
+      description: "Built company website using Next.js, React, TypeScript, and Tailwind CSS",
+      tech: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+      link: "https://lishnutechoff.vercel.app/",
+      color: "from-sky-500/20 to-blue-500/10",
+      image: "/images/lishutech.png",
+    },
+  ],
+  testimonials: [
+    {
+      quote: "Kapil consistently delivers clean, scalable front-end code and bridges design with functionality seamlessly.",
+      author: "Aarav Sharma",
+      role: "Product Manager, TechSolutions",
+      avatar: "AS",
+    },
+    {
+      quote: "Working with Kapil was a smooth experience. His attention to detail and understanding of UI/UX principles is exceptional.",
+      author: "Mira Thapa",
+      role: "Lead Designer, Creative Studio",
+      avatar: "MT",
+    },
+    {
+      quote: "Kapil's contributions to the project improved both performance and user experience. A true full-stack professional.",
+      author: "Rohit KC",
+      role: "CTO, LishuTech",
+      avatar: "RK",
+    },
+    {
+      quote: "He has an incredible knack for turning complex designs into functional, user-friendly web applications.",
+      author: "Sonal Acharya",
+      role: "Senior Frontend, Fusion Expeditions",
+      avatar: "SA",
+    },
+    {
+      quote: "Kapil is highly collaborative, always aligning engineering decisions with product goals and deadlines.",
+      author: "Niraj Joshi",
+      role: "Project Lead, Nuptse Technology",
+      avatar: "NJ",
+    },
+  ],
+};
