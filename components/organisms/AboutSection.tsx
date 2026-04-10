@@ -4,6 +4,8 @@ import { SkillGroup } from "@/components/molecules/SkillGroup";
 import { TestimonialSlider } from "@/components/molecules/TestimonialCard";
 import { portfolioData } from "@/lib/data";
 
+
+
 export function AboutSection() {
   const { personal, skills, testimonials } = portfolioData;
 
