@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import "./globals.css";
 import { CursorFollower } from "@/components/templates/CursorFollower";
+import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Kapil Kharal — Software Engineer & Designer",
