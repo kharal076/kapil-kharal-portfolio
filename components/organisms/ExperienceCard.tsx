@@ -10,6 +10,7 @@ interface ExperienceCardProps {
   isLast?: boolean;
 }
 
+
 export function ExperienceCard({ role, company, period, description, tags, isLast }: ExperienceCardProps) {
   return (
     <div className="relative flex gap-5">
